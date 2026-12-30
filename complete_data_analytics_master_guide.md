@@ -1,41 +1,5 @@
 # The Complete Data Analytics Master Guide
-**From Foundational Theory to Production-Ready Practical Execution**
 
----
-
-## Table of Contents
-1. **Page 1:** Introduction to Data Analytics & The Analytical Spectrum
-2. **Page 2:** The Data Analytics Lifecycle (CRISP-DM & Agile Analytics)
-3. **Page 3:** Data Types, Scales of Measurement & Data Structures
-4. **Page 4:** Descriptive Statistics I — Measures of Central Tendency
-5. **Page 5:** Descriptive Statistics II — Measures of Dispersion & Shape
-6. **Page 6:** Probability Theory Basics for Analysts
-7. **Page 7:** Key Probability Distributions (Normal, Binomial, Poisson)
-8. **Page 8:** Sampling, Central Limit Theorem & Confidence Intervals
-9. **Page 9:** Hypothesis Testing Fundamentals ($H_0, H_1, p$-values, Errors)
-10. **Page 10:** Common Statistical Tests ($t$-test, ANOVA, $\chi^2$)
-11. **Page 11:** Correlation, Covariance & Causation Fallacies
-12. **Page 12:** Data Acquisition, Databases & Warehousing Concepts (OLTP vs OLAP)
-13. **Page 13:** SQL Fundamentals I — Querying, Filtering & Aggregations
-14. **Page 14:** SQL Fundamentals II — Joins, Set Operations & Subqueries
-15. **Page 15:** Advanced SQL — CTEs & Window Functions
-16. **Page 16:** Data Cleaning & Wrangling Theory (Missingness & Outliers)
-17. **Page 17:** Python for Data Analytics — Environment & NumPy Basics
-18. **Page 18:** Pandas I — Series, DataFrames, Indexing & Filtering
-19. **Page 19:** Pandas II — GroupBy, Aggregations, Merging & Reshaping
-20. **Page 20:** Practical Data Cleaning Pipeline in Python
-21. **Page 21:** Exploratory Data Analysis (EDA) Framework
-22. **Page 22:** Data Visualization Theory & Principles (Tufte & Gestalt)
-23. **Page 23:** Choosing the Right Chart & Avoiding Misleading Visuals
-24. **Page 24:** Practical Visualization in Python (`matplotlib` & `seaborn`)
-25. **Page 25:** Business Intelligence (BI), KPIs, Metrics & Dashboard Design
-26. **Page 26:** Experimentation & A/B Testing End-to-End
-27. **Page 27:** Regression Analysis for Analytics (Linear & Logistic)
-28. **Page 28:** Time Series Analysis Basics (Trend, Seasonality, Moving Averages)
-29. **Page 29:** Storytelling with Data & Stakeholder Communication
-30. **Page 30:** End-to-End Capstone Project — E-Commerce Churn & Revenue Analysis
-
----
 
 ## Page 1: Introduction to Data Analytics & The Analytical Spectrum
 
@@ -635,41 +599,4 @@ daily["ma_28d"] = daily["revenue"].rolling(window=28).mean()
 
 ---
 
-## Page 29: Storytelling with Data & Stakeholder Communication
 
-### The Pyramid Principle (BLUF: Bottom Line Up Front)
-Executives do not want a chronological diary of every SQL query you ran. Lead with the answer:
-1. **Recommendation / Headline:** "Shift $20\%$ of paid search budget to Email Retention to recover $\$140\text{K}$/quarter."
-2. **Supporting Insights (3 bullets):** Key evidence, quantified impact, and confidence level.
-3. **Methodology & Appendix:** Assumptions, SQL logic, caveats, and statistical tests.
-
-### Action Titles on Slides
-* **Weak title:** "Q3 Churn Rate by Plan"
-* **Action title:** "Basic Plan churn rose $3.4\%$ in Q3, driving $70\%$ of lost MRR."
-
----
-
-## Page 30: End-to-End Capstone Project — E-Commerce Churn & Revenue Analysis
-
-### Scenario
-An e-commerce company reports flat revenue despite rising ad spend. You are asked to diagnose the issue and recommend actions.
-
-### Execution Blueprint
-1. **Define Metrics:** Track `Monthly Active Customers`, `Repeat Purchase Rate`, `Average Order Value (AOV)`, and `CAC`.
-2. **SQL Extraction:** Join `orders`, `customers`, and `marketing_spend` to build a customer-month cohort table.
-3. **Cohort Retention Analysis:** Measure % of customers acquired in Month $0$ who purchase again in Months $1, 2, 3, \dots$.
-4. **Python Diagnostics:**
-   * Check for outliers/returns skewing AOV.
-   * Run a Welch's $t$-test comparing shipping delay times for retained vs. churned customers.
-   * Fit a quick logistic regression to identify top churn drivers (e.g., `delivery_days > 5`, `support_tickets >= 2`).
-5. **Visual Summary:** Build a 1-page dashboard:
-   * Top row: MRR, Churn Rate, LTV:CAC Ratio.
-   * Middle: Cohort Retention Heatmap + Channel Acquisition Cost vs. LTV.
-   * Bottom: Top 3 actionable recommendations with projected dollar impact.
-
-### Final Checklist for Every Analytics Project
-- [ ] Business question and decision owner clearly defined.
-- [ ] Data quality checked (duplicates, nulls, outliers, join fan-outs).
-- [ ] Metrics validated against source-of-truth financial dashboards.
-- [ ] Visualizations follow clean design principles (zero clutter, honest axes).
-- [ ] Recommendations are quantified, prioritized, and actionable.
